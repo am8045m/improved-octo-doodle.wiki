@@ -4,7 +4,7 @@
 The client could be someone wanting to present a 3D model to a group of people without downloading a new app each time. The artefact would be an app that could be an add-on or is integrated into the Greenwich university app. The app would be controlled with an on-screen interface such as a joystick or buttons. The AR tool will interact with the environment by scanning a code or image in real life which would then make the object appear on their phone. The application itself will be created in unity and the image can be anything
 
 ## Idea 1
-Could be used as a map, in the same way, the treasure hunt was held at the start of freshers.
+Could be used as a map, in the same way that the treasure hunt was held at the start of freshers. where students use the AR integrated Codes they find to locate the next one and also familiarise themselves with the layout of the campus
 
 ## Idea 2
 Presenting information in a presentation but in AR, using their own 3D models
