@@ -3,4 +3,4 @@ low-fidelity and high-fidelity prototypes, key mechanics, Alpha version, etc.) t
 sections and must be evaluated before submission. You must ensure that team member names are provided
 against their work to fully acknowledge their effort.
 
-https://marvelapp.com/prototype/6cedjic (link to marvel)
+https://marvelapp.com/project/5281077 (link to marvel)
