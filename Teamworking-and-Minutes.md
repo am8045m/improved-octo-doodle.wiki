@@ -25,7 +25,7 @@ Begin creating low fidelity prototype designs
 
 # Week 8
 ### Aaron
-In charge of implementing colours, fonts and other design considerations into high-fidelity prototypes
+In charge of implementing colours, fonts and other design considerations into high-fidelity prototypes (v3)
 ### James
 Link together the high fidelity pages through buttons on the Marvel prototype
 
