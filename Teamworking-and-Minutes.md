@@ -2,12 +2,14 @@ This will involve the detailed minutes of team meetings with own choice of forma
 of contribution (adding content, editing, etc.)
 
 # Week 2 - Brainstorming and Technique Ideas
-### 
+### Aaron
+Suggesting and assessing ideas for the ideas, Aiding in the brainstorming process
 
 # Week 3 - Project management **** (Gantt Chart)
 ### 
 
 # Week 4 - Conceptual Modelling
+
 
 # Week 5 - Requirements Specification (Defining team member roles)
 
