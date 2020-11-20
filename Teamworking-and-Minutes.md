@@ -16,5 +16,6 @@ of contribution (adding content, editing, etc.)
 # Week 8
 ### Aaron
 In charge of implementing colours, fonts and other design considerations into high-fidelity prototypes
-sdfsfs
+### James
+Linked together the high fidelity pages through buttons on the Marvel prototype
 # Week 9
