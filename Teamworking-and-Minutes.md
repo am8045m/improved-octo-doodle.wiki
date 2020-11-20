@@ -2,6 +2,19 @@ This will involve the detailed minutes of team meetings with own choice of forma
 of contribution (adding content, editing, etc.)
 
 # Week 1
-# Week 1
-# Week 1
-# Week 1
+
+# Week 2
+
+# Week 3
+
+# Week 4
+
+# Week 5
+
+# Week 6
+
+# Week 8
+### Aaron
+In charge of implementing colours, fonts and other design considerations into high-fidelity prototypes
+
+# Week 9
