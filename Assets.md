@@ -6,6 +6,7 @@ C#
 Visual Studio
 
 ## LOGO
+Adobe Illustrator
 
 ## Sound Effects
 -foley
@@ -14,5 +15,4 @@ Visual Studio
 Educational theme
 Greenwich
 
-## Social Media
 Whatsapp for communication
