@@ -3,15 +3,15 @@ of contribution (adding content, editing, etc.)
 
 # Week 2 - Brainstorming and Technique Ideas
 ### Aaron
-Suggesting and assessing ideas for the ideas, Aiding in the brainstorming process
+Suggesting and assessing ideas for the ideas, Aiding in the brainstorming process (AR, VR, MR)
 
 # Week 3 - Project management **** (Gantt Chart)
 ### Aaron
-Set up trello for assigning team tasks as well as a timeline for design work
+Set up Trello for assigning team tasks as well as a timeline for design work
 
 # Week 4 - Conceptual Modelling
 ### Aaron
-Research into mobile application and 
+Research into mobile application development and implementation of VR
 
 # Week 5 - Requirements Specification (Defining team member roles)
 ### Aaron
@@ -29,6 +29,7 @@ In charge of implementing colours, fonts and other design considerations into fi
 Link together the high fidelity pages through buttons on the Marvel prototype
 
 # Week 8 Evaluation
-
+### Aaron
+Setting up group meetings to catch up with any outstanding work as well as finalising team Wiki page and Gantt Chart timeline 
 
 # Week 9 (Secure Designs)
