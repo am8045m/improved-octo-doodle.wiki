@@ -1,10 +1,10 @@
 This will involve the detailed minutes of team meetings with own choice of format and content, and equality
 of contribution (adding content, editing, etc.)
 
-# Week 1
-
-# Week 2
-
+# Week 2 Brainstorming and Technique Ideas
+### 
+# Week 3 Project management **** (Gantt Chart)
+### 
 # Week 3
 
 # Week 4
