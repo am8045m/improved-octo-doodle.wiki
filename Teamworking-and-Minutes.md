@@ -12,6 +12,8 @@ Suggesting and assessing ideas for the ideas, Aiding in the brainstorming proces
 
 
 # Week 5 - Requirements Specification (Defining team member roles)
+### Aaron
+Conducting research on the roles and responsibilities of the designer with considerations of UI and mobile applications
 
 # Week 6
 ### James
