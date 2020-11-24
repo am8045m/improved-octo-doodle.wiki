@@ -12,6 +12,8 @@ Set up Trello for assigning team tasks as well as a timeline for design work
 # Week 4 - Conceptual Modelling
 ### Aaron
 Research into mobile application development and implementation of VR
+### James
+Research similar mobile apps in the AR/VR educational genre
 
 # Week 5 - Requirements Specification (Defining team member roles)
 ### Aaron
