@@ -22,7 +22,7 @@ Research into mobile application development and implementation of VR
 ### James
 Research similar mobile apps in the AR/VR educational genre
 ### Zulqarnain
-Researched designing an Android app on Unity engine (3 Hours)
+Researched designing an Android app on Unity engine (3 Hours) <br/>
 Researched VR/AR apps (2 Hours)
 
 
@@ -32,7 +32,7 @@ Conducting research on the roles and responsibilities of the designer with consi
 ### James
 Look into the roles and responsibilities of the artist in the context of mobile applications
 ### Zulqarnain
-Added to the requirements lists (2 hour)
+Added to the requirements lists (2 hour) <br/>
 Added tasks related to my role on Trello and assigned them under my name (1 hour)
 
 
@@ -41,11 +41,11 @@ Added tasks related to my role on Trello and assigned them under my name (1 hour
 Begin coming up with and refining logo ideas,
 Begin creating low fidelity prototype designs
 ### Zulqarnain
-Joined team on Marvel and started creating Low fidelity prototypes for (7 Hours):
-Landing Page.V1
-Model Page.V1
-Library Page.V1
-Library Page. V2
+Joined team on Marvel and started creating Low fidelity prototypes for (7 Hours): <br/>
+Landing Page.V1 <br/>
+Model Page.V1 <br/>
+Library Page.V1 <br/>
+Library Page. V2 
 
 
 # Week 7 Skills Week
@@ -54,9 +54,9 @@ In charge of implementing colours, fonts and other design considerations into fi
 ### James
 Link together the high fidelity pages through buttons on the Marvel prototype
 ### Zulqarnain
-Started creating High fidelity prototypes for (10 Hours):
-Landing Page.V1
-Model Page.V1
+Started creating High fidelity prototypes for (10 Hours): <br/>
+Landing Page.V1 <br/>
+Model Page.V1 <br/>
 Library Page.V1
 
 
