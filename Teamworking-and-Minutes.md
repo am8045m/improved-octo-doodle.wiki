@@ -13,7 +13,7 @@ Began the brainstorming process and formed ideas about educational and AR/VR app
 ### Aaron
 Set up Trello for assigning team tasks as well as a timeline for design work
 ### Zulqarnain
-Set Up team on Trello and GitHub (20 Minutes)
+Set Up team on Trello and GitHub (20 Minutes) <br/>
 Added tasks to Trello and GitHub Wiki (1 hour 40 Minutes
 
 # Week 4 - Conceptual Modelling
