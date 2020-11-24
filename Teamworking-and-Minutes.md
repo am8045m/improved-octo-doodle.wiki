@@ -30,7 +30,7 @@ Researched VR/AR apps (2 Hours)
 ### Aaron
 Conducting research on the roles and responsibilities of the designer with considerations of UI and mobile applications
 ### James
-Look into the roles and responsibilities of the artist in the context of mobile applications
+Looked into the roles and responsibilities of the artist in the context of mobile applications
 ### Zulqarnain
 Added to the requirements lists (2 hour) <br/>
 Added tasks related to my role on Trello and assigned them under my name (1 hour)
@@ -38,8 +38,8 @@ Added tasks related to my role on Trello and assigned them under my name (1 hour
 
 # Week 6 Prototype Design
 ### James
-Begin coming up with and refining logo ideas,
-Begin creating low fidelity prototype designs
+Began coming up with and refining logo ideas,
+Began creating low fidelity prototype designs
 ### Zulqarnain
 Joined team on Marvel and started creating Low fidelity prototypes for (7 Hours): <br/>
 Landing Page.V1 <br/>
@@ -52,7 +52,7 @@ Library Page. V2
 ### Aaron
 In charge of implementing colours, fonts and other design considerations into final high-fidelity prototypes (v3)
 ### James
-Link together the high fidelity pages through buttons on the Marvel prototype
+Link together the high fidelity pages through buttons on the Marvel prototype, Finalised logo ideas
 ### Zulqarnain
 Started creating High fidelity prototypes for (10 Hours): <br/>
 Landing Page.V1 <br/>
