@@ -4,33 +4,59 @@ of contribution (adding content, editing, etc.)
 # Week 2 - Brainstorming and Technique Ideas
 ### Aaron
 Suggesting and assessing ideas for the ideas, Aiding in the brainstorming process (AR, VR, MR)
+### Zulqarnain
+Brainstorming Ideas using SCAMPER, Bootlegging and Lateral thinking techniques (6 Hours)
 
 # Week 3 - Project management **** (Gantt Chart)
 ### Aaron
 Set up Trello for assigning team tasks as well as a timeline for design work
+### Zulqarnain
+Set Up team on Trello and GitHub (20 Minutes)
+Added tasks to Trello and GitHub Wiki (1 hour 40 Minutes
 
 # Week 4 - Conceptual Modelling
 ### Aaron
 Research into mobile application development and implementation of VR
 ### James
 Research similar mobile apps in the AR/VR educational genre
+### Zulqarnain
+Researched designing an Android app on Unity engine (3 Hours)
+Researched VR/AR apps (2 Hours)
+
 
 # Week 5 - Requirements Specification (Defining team member roles)
 ### Aaron
 Conducting research on the roles and responsibilities of the designer with considerations of UI and mobile applications
 ### James
 Look into the roles and responsibilities of the artist in the context of mobile applications
+### Zulqarnain
+Added to the requirements lists (2 hour)
+Added tasks related to my role on Trello and assigned them under my name (1 hour)
+
 
 # Week 6 Prototype Design
 ### James
 Begin coming up with and refining logo ideas,
 Begin creating low fidelity prototype designs
+### Zulqarnain
+Joined team on Marvel and started creating Low fidelity prototypes for (7 Hours):
+Landing Page.V1
+Model Page.V1
+Library Page.V1
+Library Page. V2
+
 
 # Week 7 Skills Week
 ### Aaron
 In charge of implementing colours, fonts and other design considerations into final high-fidelity prototypes (v3)
 ### James
 Link together the high fidelity pages through buttons on the Marvel prototype
+### Zulqarnain
+Started creating High fidelity prototypes for (10 Hours):
+Landing Page.V1
+Model Page.V1
+Library Page.V1
+
 
 # Week 8 Evaluation
 ### Aaron
