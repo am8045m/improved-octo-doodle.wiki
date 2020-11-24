@@ -52,7 +52,7 @@ Library Page. V2
 ### Aaron
 In charge of implementing colours, fonts and other design considerations into final high-fidelity prototypes (v3)
 ### James
-Link together the high fidelity pages through buttons on the Marvel prototype, Finalised logo ideas
+Linked together the high fidelity landing, model and library pages through buttons on the Marvel prototype, Finalised logo ideas
 ### Zulqarnain
 Started creating High fidelity prototypes for (10 Hours): <br/>
 Landing Page.V1 <br/>
