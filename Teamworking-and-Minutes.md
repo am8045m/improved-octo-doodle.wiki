@@ -20,7 +20,7 @@ Added tasks to Trello and GitHub Wiki (1 hour 40 Minutes)
 ### Aaron
 Research into mobile application development and implementation of VR
 ### James
-Research similar mobile apps in the AR/VR educational genre
+Researched similar mobile apps in the AR/VR educational genre
 ### Zulqarnain
 Researched designing an Android app on Unity engine (3 Hours) <br/>
 Researched VR/AR apps (2 Hours)
