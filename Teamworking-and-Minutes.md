@@ -16,6 +16,8 @@ Research into mobile application development and implementation of VR
 # Week 5 - Requirements Specification (Defining team member roles)
 ### Aaron
 Conducting research on the roles and responsibilities of the designer with considerations of UI and mobile applications
+### James
+Look into the roles and responsibilities of the artist in the context of mobile applications
 
 # Week 6 Prototype Design
 ### James
