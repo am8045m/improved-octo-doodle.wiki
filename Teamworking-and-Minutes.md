@@ -6,6 +6,8 @@ of contribution (adding content, editing, etc.)
 Suggesting and assessing ideas for the ideas, Aiding in the brainstorming process (AR, VR, MR)
 ### Zulqarnain
 Brainstorming Ideas using SCAMPER, Bootlegging and Lateral thinking techniques (6 Hours)
+### James
+Began the brainstorming process and formed ideas about educational and AR/VR apps
 
 # Week 3 - Project management **** (Gantt Chart)
 ### Aaron
