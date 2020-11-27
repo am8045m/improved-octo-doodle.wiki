@@ -25,7 +25,7 @@ Beginning to implement assets within unity (Buttons) with considerations to desi
 Begin designing the user interface and finalise ideas about colour etc. using Photoshop
 
 ### Jordan
-Gather the assets needed for the app production in unity (ar core, etc.)
+Gather the assets needed for the app production in unity (AR core, etc.)
 
 
 # Week 3
@@ -34,6 +34,9 @@ Gather the assets needed for the app production in unity (ar core, etc.)
 
 ### James
 Create UI icons and buttons as well as finalising logo design in Photoshop
+
+### Jordan
+Focus on AR camera implimentation
 
 # Week 4
 
