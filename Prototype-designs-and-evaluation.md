@@ -16,5 +16,5 @@ I did this etc
 which was good but...
 
 ## Aaron
-I did this etc
-which was good but...
+Completed research into font choices and colour palettes.
+Creating the final iterations (V3) of the app, implementing the design considerations.
