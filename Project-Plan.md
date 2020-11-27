@@ -1,12 +1,12 @@
 **SCREENSHOT**
 
-## This task requires a full breakdown of the project development (Term 2) in tasks using a Gantt chart with a brief description for each main task against each group role.
+## A full breakdown of the project development (Term 2) in tasks using a Gantt chart with a brief description for each main task against each group role.
 
 # Week 1 - SCRUM methodology
 ## Identify this sprint's Scrum Masters; Set up the Wiki for Term 2 AND with the Sprint Report (see template); Start working on your first Sprint - backlog and start developing!
 
 ### Aaron
-Creating assets to be implemented in the applications (Buttons, text, backgrounds, images) and planning how they might be integrated into Unity, research into UI. Planning of individual tasks with consideration of SCRUM
+Creating assets to be implemented in the applications (Buttons, text, backgrounds, images) and planning how they might be integrated into Unity, research into UI. Planning of individual tasks with SCRUM.
 
 ### James
 Begin planning out the work that will be completed over the coming weeks and use SCRUM
@@ -20,7 +20,7 @@ text
 # Week 2
 
 ### Aaron
-Beginning to implement assets within unity (Buttons) with considerations to design layout
+Begin to implement assets within unity (Buttons) with considerations to design layout and user function.
 
 ### James
 Begin designing the user interface and finalise ideas about colour etc. using Photoshop
@@ -32,16 +32,18 @@ Gather the assets needed for the app production in unity (AR core, etc.)
 # Week 3
 
 ### Aaron
+Finalisation of logo designs and UI layout within Unity.
 
 ### James
 Create UI icons and buttons as well as finalising logo design in Photoshop
 
 ### Jordan
-Focus on AR camera implimentation
+Focus on AR camera implementation
 
 # Week 4
 
 ### Aaron
+Creation of 3D models within Maya.
 
 ### James
 Create 3D models in Maya
@@ -52,6 +54,7 @@ Focus on DMP Must have implementation
 # Week 5
 
 ### Aaron
+Combining 3D models with the AR interface. Exporting models as .fbx files and importing them into unity.
 
 ### James
 Finalise 3D models in Maya and bring them into unity to begin incorporating them into unity
@@ -59,6 +62,7 @@ Finalise 3D models in Maya and bring them into unity to begin incorporating them
 # Week 6
 
 ### Aaron
+Complete AR implementation, ensuring it runs correctly with no serious faults.
 
 ### James
 Finalise UI canvas in Unity, making sure all assets are in place and are functioning accordingly
@@ -66,6 +70,7 @@ Finalise UI canvas in Unity, making sure all assets are in place and are functio
 # Week 7
 
 ### Aaron
+Assessing functionality, ensuring the quality of the "must-have" features. Working on any critical errors and fixing them before the user tests.
 
 ### James
 Test out app and attend to any bugs or issues
@@ -73,6 +78,7 @@ Test out app and attend to any bugs or issues
 # Week 8
 
 ### Aaron
+Testing and debugging UI, ensuring the experience is seamless and finalising features.
 
 ### James
 Finalising testing and make sure the app is fully working
