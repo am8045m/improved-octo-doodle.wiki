@@ -53,6 +53,9 @@ Focus on DMP Must have implementation
 
 ### Aaron
 
+### James
+Finalise 3D models in Maya and bring them into unity to begin incorporating them into unity
+
 # Week 6
 
 ### Aaron
