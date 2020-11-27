@@ -25,7 +25,8 @@ Beginning to implement assets within unity (Buttons) with considerations to desi
 Begin designing the user interface and finalise ideas about colour etc. using Photoshop
 
 ### Jordan
-Consolidate research behind AR app development and Android app development in unity. Plan out the work for the development cycle and use SCRUM
+Gather the assets needed for the app production in unity (ar core, etc.)
+
 
 # Week 3
 
@@ -44,9 +45,6 @@ Create 3D models in Maya
 # Week 5
 
 ### Aaron
-
-### James
-Finalise the 3D models from Maya and bring them into Unity to begin incorporating them into the functionality
 
 # Week 6
 
