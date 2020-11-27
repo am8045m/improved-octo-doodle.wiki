@@ -3,7 +3,7 @@
 ## This task requires a full breakdown of the project development (Term 2) in tasks using a Gantt chart with a brief description for each main task against each group role.
 
 # Week 1 - SCRUM methodology
-
+## Identify this sprint's Scrum Masters; Set up the Wiki for Term 2 AND with the Sprint Report (see template); Start working on your first Sprint - backlog and start developing!
 ### Aaron
 Creating assets to be implemented in the applications (Buttons, text, backgrounds, images)
 
