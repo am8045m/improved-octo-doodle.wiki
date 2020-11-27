@@ -6,3 +6,7 @@ You must ensure that team member names are provided
 against their work to fully acknowledge their effort.
 
 https://marvelapp.com/project/5281077 (link to marvel)
+
+## Low-Fidelity Prototypes
+
+## High-Fidelity Prototypes
