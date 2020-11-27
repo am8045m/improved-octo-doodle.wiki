@@ -5,7 +5,7 @@
 # Week 1
 
 ### Aaron
-Creating assets
+Creating assets to be implemented in the applications (Buttons, text, backgrounds, images)
 
 ### James
 Begin planning out the work that will be completed over the coming weeks and use SCRUM
