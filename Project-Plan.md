@@ -92,6 +92,10 @@ Testing and debugging UI, ensuring the experience is seamless and finalising fea
 ### James
 Finalising testing and make sure the app is fully working
 
+### Jordan
+Final testing and debugging
+
+
 # Week 9 - Feedback
 ## Presenting artefacts to date and receiving constructive feedback in preparation for the end of term demos
 
