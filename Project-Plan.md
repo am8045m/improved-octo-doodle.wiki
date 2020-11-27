@@ -14,7 +14,7 @@ Begin planning out the work that will be completed over the coming weeks and use
 ### Jordan
 Consolidate research behind AR app development and Android app development in unity. Plan out the work for the development cycle and use SCRUM
 
-### Naini
+### Zulqarnain
 text
 
 # Week 2
