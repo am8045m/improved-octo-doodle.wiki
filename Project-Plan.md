@@ -61,4 +61,9 @@ Create 3D models in Maya
 
 ### Aaron
 
+# Week 9 - Feedback
+## Presenting artefacts to date and receiving constructive feedback in preparation for the end of term demos
+
+# Week 10 - Demo
+## Presentation of the work, specific to each member's role
 
