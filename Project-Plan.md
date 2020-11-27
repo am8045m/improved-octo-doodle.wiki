@@ -49,7 +49,7 @@ Creation of 3D models within Maya.
 Create 3D models in Maya
 
 ### Jordan
-Focus on DMP and implemented the Must-have features
+Focus on DMP and implement the Must-have features
 
 # Week 5
 
@@ -60,7 +60,7 @@ Combining 3D models with the AR interface. Exporting models as .fbx files and im
 Finalise 3D models in Maya and bring them into unity to begin incorporating them into unity
 
 ### Jordan
-Test code and import it into the project.
+Create and code the UI.
 
 # Week 6
 
@@ -70,6 +70,9 @@ Complete AR implementation, ensuring it runs correctly with no serious faults.
 ### James
 Finalise UI canvas in Unity, making sure all assets are in place and are functioning accordingly
 
+### Jordan
+Test code and finalise AR implimentation and UI.
+
 # Week 7
 
 ### Aaron
@@ -77,6 +80,9 @@ Assessing functionality, ensuring the quality of the "must-have" features. Worki
 
 ### James
 Test out app and attend to any bugs or issues
+
+### Jordan
+Continued testing and working on DMP and implement the should and could have features
 
 # Week 8
 
