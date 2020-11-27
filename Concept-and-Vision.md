@@ -1,8 +1,8 @@
 # An AR application used to aid in an educational environment (University of Greenwich)
 
-## What kind of app will it be?
-## Is it going to tell a story?
-## Will it be gamified?
+# What kind of app will it be?
+# Is it going to tell a story?
+# Will it be gamified?
 
 ## The App
 The client could be someone wanting to present a 3D model to a group of people without downloading a new app each time. The artefact would be an app that could be an add-on or is integrated into the Greenwich university app. The app would be controlled with an on-screen interface such as a joystick or buttons. The AR tool will interact with the environment by scanning a code or image in real life which would then make the object appear on their phone. The application itself will be created in unity and the image can be anything
