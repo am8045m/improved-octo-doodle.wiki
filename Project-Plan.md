@@ -22,7 +22,7 @@ text
 Beginning to implement assets within unity (Buttons) with considerations to design layout
 
 ### James
-Begin designing the user interface and finalise ideas about colour etc.
+Begin designing the user interface and finalise ideas about colour etc. using Photoshop
 
 # Week 3
 
