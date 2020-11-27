@@ -1,19 +1,24 @@
-## UNITY
-3D models - Environment, Characters
+## Dev Engine
+* Unity
+
+## 3D Models
+* Maya
 
 ## Code
-C#
-Visual Studio
+* C#
+* Visual Studio
 
 ## LOGO
-Adobe Illustrator
+* Adobe Illustrator
 
 ## Sound Effects
-On-click sounds (royalty free)
-Audacity
+* On-click sounds (royalty free)
+* Audacity
 
 ## Colour Scheme
-Educational theme
-Greenwich
+* Educational theme
+* Greenwich
 
-Whatsapp for communication
+## Communication
+* Whatsapp
+* Teams
