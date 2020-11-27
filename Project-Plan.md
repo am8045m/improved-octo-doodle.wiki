@@ -45,6 +45,9 @@ Create 3D models in Maya
 
 ### Aaron
 
+### James
+Finalise the 3D models from Maya and bring them into Unity to begin incorporating them into the functionality
+
 # Week 6
 
 ### Aaron
