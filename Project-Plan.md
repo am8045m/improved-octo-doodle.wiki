@@ -64,6 +64,9 @@ Finalise UI canvas in Unity, making sure all assets are in place and are functio
 
 ### Aaron
 
+### James
+Test out app and attend to any bugs or issues
+
 # Week 8
 
 ### Aaron
