@@ -4,6 +4,16 @@
 # Week 1
 
 ### Aaron
+text
+
+### James
+text
+
+### Jordan
+text
+
+### Naini
+text
 
 # Week 2
 
