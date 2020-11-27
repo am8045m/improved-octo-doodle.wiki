@@ -63,5 +63,7 @@ Library Page.V1
 # Week 8 Evaluation
 ### Aaron
 Setting up group meetings to catch up with any outstanding work as well as finalising team Wiki page and Gantt Chart timeline 
+### James
+Began reviewing content from the wiki to analyse what still needed doing, Worked with teammates to allocate credit to each member for different completed components
 
 # Week 9 (Secure Designs)
