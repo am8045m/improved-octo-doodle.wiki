@@ -16,5 +16,4 @@ I did this etc
 which was good but...
 
 ## Aaron
-Completed research into font choices and colour palettes.
-Creating the final iterations (V3) of the app, implementing the design considerations.
+Completed research into font choices and colour palettes and then created the final iterations (V3) of the app UI, implementing the design considerations.
