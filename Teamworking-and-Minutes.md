@@ -27,8 +27,8 @@ Researched similar mobile apps in the AR/VR educational genre, found an article 
 Researched designing an Android app on Unity engine <br/>
 Researched VR/AR apps
 ### Jordan
-Researched designing an Android app in Unity
-Researched implementing AR/VR in unity projects (AR Core, etc.)
+Researched designing an Android app in Unity <br/>
+Researched implementing AR/VR in unity projects (AR Core, etc.) <br/>
 
 # Week 5 - Requirements Specification (Defining team member roles)
 ### Aaron
@@ -57,7 +57,7 @@ Library Page. V2
 Created a Marvel project for producing low fidelity prototypes <br/>
 Created a low fidelity prototype model of the history page <br/>
 Created a low fidelity prototype model of the login screen <br/>
-Created a low fidelity prototype model of the Search page <br/>
+Created a low fidelity prototype model of the Search page
 
 # Week 7 Skills Week
 ### Aaron
@@ -72,7 +72,7 @@ Library Page.V1
 ### Jordan
 Created a high fidelity prototype model of the history page <br/>
 Created a high fidelity prototype model of the login page <br/>
-Created a high fidelity prototype model of the Search page <br/>
+Created a high fidelity prototype model of the Search page 
 
 # Week 8 Evaluation
 ### Aaron
