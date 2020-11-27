@@ -5,7 +5,8 @@
 # Week 1 - SCRUM methodology
 ## Identify this sprint's Scrum Masters; Set up the Wiki for Term 2 AND with the Sprint Report (see template); Start working on your first Sprint - backlog and start developing!
 ### Aaron
-Creating assets to be implemented in the applications (Buttons, text, backgrounds, images)
+### Aaron
+Creating assets to be implemented in the applications (Buttons, text, backgrounds, images) and planning how they might be integrated into Unity, research into UI. Planning of individual tasks with consideration of SCRUM
 
 ### James
 Begin planning out the work that will be completed over the coming weeks and use SCRUM
