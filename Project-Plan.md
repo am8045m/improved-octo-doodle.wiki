@@ -49,7 +49,7 @@ Creation of 3D models within Maya.
 Create 3D models in Maya
 
 ### Jordan
-Focus on DMP Must have implementation
+Focus on DMP and implemented the Must-have features
 
 # Week 5
 
@@ -58,6 +58,9 @@ Combining 3D models with the AR interface. Exporting models as .fbx files and im
 
 ### James
 Finalise 3D models in Maya and bring them into unity to begin incorporating them into unity
+
+### Jordan
+Test code and import it into the project.
 
 # Week 6
 
