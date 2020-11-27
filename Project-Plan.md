@@ -4,7 +4,7 @@
 # Week 1
 
 ### Aaron
-text
+Creating assets
 
 ### James
 text
@@ -18,6 +18,7 @@ text
 # Week 2
 
 ### Aaron
+Beginning to implement assets within unity (Buttons) with considerations to design layout
 
 # Week 3
 
