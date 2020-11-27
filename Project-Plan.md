@@ -38,6 +38,9 @@ Create UI icons and buttons as well as finalising logo design in Photoshop
 
 ### Aaron
 
+### James
+Create 3D models in Maya
+
 # Week 5
 
 ### Aaron
