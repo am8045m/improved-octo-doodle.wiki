@@ -8,6 +8,8 @@ Suggesting and assessing ideas for the ideas, Aiding in the brainstorming proces
 Brainstorming Ideas using SCAMPER, Bootlegging and Lateral thinking techniques
 ### James
 Began the brainstorming process and formed ideas about educational and AR/VR apps
+### Jordan
+Began brainstorming and forming ideas for features used in the app (AR, VR)
 
 # Week 3 - Project management **** (Gantt Chart)
 ### Aaron
@@ -24,7 +26,9 @@ Researched similar mobile apps in the AR/VR educational genre, found an article 
 ### Zulqarnain
 Researched designing an Android app on Unity engine <br/>
 Researched VR/AR apps
-
+### Jordan
+Researched designing an Android app in Unity
+Researched implementing AR/VR in unity projects (AR Core, etc.)
 
 # Week 5 - Requirements Specification (Defining team member roles)
 ### Aaron
@@ -34,7 +38,10 @@ Looked into the roles and responsibilities of the artist in the context of mobil
 ### Zulqarnain
 Added to the requirements lists <br/>
 Added tasks related to my role on Trello and assigned them under my name
-
+### Jordan
+Conducted research into my role of developer
+Created a Trello to manage project role delegation
+Assigned tasks relevant to my role under my name
 
 # Week 6 Prototype Design
 ### James
@@ -46,7 +53,11 @@ Landing Page.V1 <br/>
 Model Page.V1 <br/>
 Library Page.V1 <br/>
 Library Page. V2 
-
+### Jordan
+Created a Marvel project for producing low fidelity prototypes
+Created a low fidelity prototype model of the history page
+Created a low fidelity prototype model of the login screen
+Created a low fidelity prototype model of the Search page
 
 # Week 7 Skills Week
 ### Aaron
@@ -58,12 +69,16 @@ Started creating High fidelity prototypes for: <br/>
 Landing Page.V1 <br/>
 Model Page.V1 <br/>
 Library Page.V1
-
+### Jordan
+Created a high fidelity prototype model of the history page
+Created a high fidelity prototype model of the Log in page
+Created a high fidelity prototype model of the Search page
 
 # Week 8 Evaluation
 ### Aaron
 Setting up group meetings to catch up with any outstanding work as well as finalising team Wiki page and Gantt Chart timeline 
 ### James
 Began reviewing content from the wiki to analyse what still needed doing, Worked with teammates to allocate credit to each member for different completed components
-
+### Jordan
+Worked on outstanding tasks from the wiki as well as making sure all work that I did was credited.
 # Week 9 (Secure Designs)
