@@ -11,7 +11,7 @@ Creating assets to be implemented in the applications (Buttons, text, background
 Begin planning out the work that will be completed over the coming weeks and use SCRUM
 
 ### Jordan
-text
+Consolidate research behind AR app development and Android app development in unity. Plan out the work for the development cycle and use SCRUM
 
 ### Naini
 text
