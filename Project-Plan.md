@@ -21,6 +21,9 @@ text
 ### Aaron
 Beginning to implement assets within unity (Buttons) with considerations to design layout
 
+### James
+Begin designing the user interface and finalise ideas about colour etc.
+
 # Week 3
 
 ### Aaron
