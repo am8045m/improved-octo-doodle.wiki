@@ -9,7 +9,8 @@ Visual Studio
 Adobe Illustrator
 
 ## Sound Effects
--foley
+On-click sounds (royalty free)
+Audacity
 
 ## Colour Scheme
 Educational theme
