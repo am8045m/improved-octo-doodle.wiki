@@ -24,6 +24,9 @@ Beginning to implement assets within unity (Buttons) with considerations to desi
 ### James
 Begin designing the user interface and finalise ideas about colour etc. using Photoshop
 
+### Jordan
+Consolidate research behind AR app development and Android app development in unity. Plan out the work for the development cycle and use SCRUM
+
 # Week 3
 
 ### Aaron
