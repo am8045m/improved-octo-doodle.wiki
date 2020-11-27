@@ -45,6 +45,9 @@ Focus on AR camera implimentation
 ### James
 Create 3D models in Maya
 
+### Jordan
+Focus on DMP Must have implimentation
+
 # Week 5
 
 ### Aaron
