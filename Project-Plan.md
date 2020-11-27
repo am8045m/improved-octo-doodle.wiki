@@ -28,6 +28,9 @@ Begin designing the user interface and finalise ideas about colour etc. using Ph
 
 ### Aaron
 
+### James
+Create UI icons and buttons as well as finalising logo design in Photoshop
+
 # Week 4
 
 ### Aaron
