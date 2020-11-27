@@ -8,7 +8,7 @@
 Creating assets
 
 ### James
-text
+Begin planning out the work that will be completed over the coming weeks and use SCRUM
 
 ### Jordan
 text
