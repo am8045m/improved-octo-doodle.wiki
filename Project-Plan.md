@@ -57,8 +57,7 @@ Focus on DMP Must have implementation
 
 ### Aaron
 
-### James
-Finalise UI canvas in Unity, making sure all assets are in place and are functioning accordingly
+
 
 # Week 7
 
