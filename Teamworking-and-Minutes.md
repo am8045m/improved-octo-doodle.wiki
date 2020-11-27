@@ -54,10 +54,10 @@ Model Page.V1 <br/>
 Library Page.V1 <br/>
 Library Page. V2 
 ### Jordan
-Created a Marvel project for producing low fidelity prototypes
-Created a low fidelity prototype model of the history page
-Created a low fidelity prototype model of the login screen
-Created a low fidelity prototype model of the Search page
+Created a Marvel project for producing low fidelity prototypes <br/>
+Created a low fidelity prototype model of the history page <br/>
+Created a low fidelity prototype model of the login screen <br/>
+Created a low fidelity prototype model of the Search page <br/>
 
 # Week 7 Skills Week
 ### Aaron
@@ -70,9 +70,9 @@ Landing Page.V1 <br/>
 Model Page.V1 <br/>
 Library Page.V1
 ### Jordan
-Created a high fidelity prototype model of the history page
-Created a high fidelity prototype model of the Log in page
-Created a high fidelity prototype model of the Search page
+Created a high fidelity prototype model of the history page <br/>
+Created a high fidelity prototype model of the login page <br/>
+Created a high fidelity prototype model of the Search page <br/>
 
 # Week 8 Evaluation
 ### Aaron
