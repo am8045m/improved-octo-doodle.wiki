@@ -7,6 +7,18 @@ against their work to fully acknowledge their effort.
 
 https://marvelapp.com/project/5281077 (link to marvel)
 
-## Low-Fidelity Prototypes
+## Aaron
+I did this etc
+which was good but...
 
-## High-Fidelity Prototypes
+## James
+I did this etc
+which was good but...
+
+## Jordan
+I did this etc
+which was good but...
+
+## Naini
+I did this etc
+which was good but...
