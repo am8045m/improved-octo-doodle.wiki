@@ -1,4 +1,4 @@
-https://github.com/am8045m/improved-octo-doodle/issues/1#issue-752811673
+
 **SCREENSHOT**
 
 ## A full breakdown of the project development (Term 2) in tasks using a Gantt chart with a brief description for each main task against each group role.
