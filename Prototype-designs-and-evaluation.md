@@ -30,7 +30,15 @@ Camera Page<br/>
 <br/>
 Tutorial Page<br/>
 ![HF - Tutorial Page](https://user-images.githubusercontent.com/72602902/100546636-4fab3d80-325a-11eb-88ff-f003318d1fc0.png)
-
+<br/>
+References<br/>
+Skeleton- <a href="https://depositphotos.com/category/professions.html">Human Skeleton bones anatomy structure of the human body isolated - 3d render - depositphotos.com</a> #
+<br/>
+Skull- https://www.pxfuel.com/en/free-photo-jmhdv  
+<br/>
+Foot- https://www.pikrepo.com/ntgtw/human-foot-skeleton 
+<br/>
+Arm- https://www.needpix.com/photo/1533325/upper-limb-bones-human-arm-hand-grey-background-anatomy 
 
 ## Aaron
 Completed research into font choices and colour palettes and then created the final iterations (V3) of the app UI, implementing the design considerations.  
