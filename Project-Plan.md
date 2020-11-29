@@ -1,6 +1,6 @@
 ![Gantt Chart Week 1-3](https://user-images.githubusercontent.com/72602902/100530322-6618b100-31e8-11eb-90c0-fa9d0a7dda21.png)
 
-![Gantt Chart Week 3-6](https://user-images.githubusercontent.com/72602902/100530457-44b8c480-31ea-11eb-8583-f90417fc8a40.png)
+![Gantt Chart Week 3-6](https://user-images.githubusercontent.com/72602902/100530472-7d589e00-31ea-11eb-89fb-d366166f7545.png)
 **SCREENSHOT**
 
 ## A full breakdown of the project development (Term 2) in tasks using a Gantt chart with a brief description for each main task against each group role.
