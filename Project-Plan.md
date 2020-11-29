@@ -21,7 +21,7 @@ Begin planning out the work that will be completed over the coming weeks and use
 Consolidate research behind AR app development and Android app development in unity. Plan out the work for the development cycle and use SCRUM
 
 ### Zulqarnain
-text
+Add tasks for term 2 to Trello and finish research about Augmented Reality in Unity
 
 # Week 2
 
@@ -33,6 +33,9 @@ Begin designing the user interface and finalise ideas about colour etc. using Ph
 
 ### Jordan
 Gather the assets needed for the app production in unity (AR core, etc.)
+
+### Zulqarnain
+Programme Augmented Reality into the Unity project and test that it can recognise triggers (Models/QR Codes)
 
 
 # Week 3
@@ -46,6 +49,9 @@ Create UI icons and buttons as well as finalising logo design in Photoshop
 ### Jordan
 Focus on AR camera implementation
 
+### Zulqarnain
+Finish implementation of AR and begin introducing 'Must Have' requirements into Unity project
+
 # Week 4
 
 ### Aaron
@@ -56,6 +62,9 @@ Create 3D models in Maya
 
 ### Jordan
 Focus on DMP and implement the Must-have features
+
+### Zulqarnain
+Continue working on 'Must Have' requirements
 
 # Week 5
 
@@ -68,6 +77,9 @@ Finalise 3D models in Maya and bring them into unity to begin incorporating them
 ### Jordan
 Create and code the UI.
 
+### Zulqarnain
+Finish 'Must Have' requirements and begin adding functionality to the UI(e.g. link buttons to different pages of the app)
+
 # Week 6
 
 ### Aaron
@@ -78,6 +90,9 @@ Finalise UI canvas in Unity, making sure all assets are in place and are functio
 
 ### Jordan
 Test code and finalise AR implimentation and UI.
+
+### Zulqarnain
+Test the Unity project for bugs and fix them
 
 # Week 7
 
@@ -90,6 +105,9 @@ Test out app and attend to any bugs or issues
 ### Jordan
 Continued testing and working on DMP and implement the should and could have features
 
+### Zulqarnain
+If Debugging is complete, begin adding 'should' and 'could' Have requirements
+
 # Week 8
 
 ### Aaron
@@ -101,6 +119,8 @@ Finalising testing and make sure the app is fully working
 ### Jordan
 Final testing and debugging
 
+### Zulqarnain
+Continue bug testing with the added features and testing the final product (on an Android device)
 
 # Week 9 - Feedback
 ## Presenting artefacts to date and receiving constructive feedback in preparation for the end of term demos
