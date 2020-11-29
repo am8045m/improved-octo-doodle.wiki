@@ -16,8 +16,8 @@ I did this etc
 which was good but...
 
 ## Aaron
-Completed research into font choices and colour palettes and then created the final iterations (V3) of the app UI, implementing the design considerations.
-images accessed from
-(https://www.needpix.com/photo/1422451/skeleton-ryan-grey-3d-sculpture-isolated-white-background-human)
-()
+Completed research into font choices and colour palettes and then created the final iterations (V3) of the app UI, implementing the design considerations.  
+images accessed from  
+(https://www.needpix.com/photo/1422451/skeleton-ryan-grey-3d-sculpture-isolated-white-background-human)  
+(https://www.needpix.com/photo/1760277/carburetor-engine-motor-metal-rendering-3d)  
 (https://pixabay.com/vectors/brain-3d-thought-mind-mental-3659413/)
