@@ -1,3 +1,4 @@
+https://user-images.githubusercontent.com/72602902/100530274-f30f3a80-31e7-11eb-8228-da73d3915916.png
 **SCREENSHOT**
 
 ## A full breakdown of the project development (Term 2) in tasks using a Gantt chart with a brief description for each main task against each group role.
