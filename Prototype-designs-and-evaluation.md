@@ -12,10 +12,9 @@ I did this etc
 which was good but...
 
 ## Zulqarnain
-I did this etc
-which was good but...
 ![LF - Landing Page](https://user-images.githubusercontent.com/72602902/100546576-06f38480-325a-11eb-9cca-e76095ea9e17.png)
 ![HF - Landing Page](https://user-images.githubusercontent.com/72602902/100546579-0a870b80-325a-11eb-89f5-87deeac1c872.png)
+Landing Page
 ![LF - Model Page](https://user-images.githubusercontent.com/72602902/100546583-11158300-325a-11eb-98f0-67b7149ae6c6.png)
 ![HF - Model Page](https://user-images.githubusercontent.com/72602902/100546585-15da3700-325a-11eb-8ce2-445fff6f2897.png)
 ![LF - Library Page](https://user-images.githubusercontent.com/72602902/100546587-17a3fa80-325a-11eb-8f47-95e8d96b4946.png)
