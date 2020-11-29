@@ -16,21 +16,59 @@ Landing Page<br/>
 ![LF - Landing Page](https://user-images.githubusercontent.com/72602902/100546576-06f38480-325a-11eb-9cca-e76095ea9e17.png)
 ![HF - Landing Page](https://user-images.githubusercontent.com/72602902/100546579-0a870b80-325a-11eb-89f5-87deeac1c872.png)
 <br/>
+The landing page will be where the user is taken to after sign in/start up and so should contain important information about the user and app. It should also act as a hub for the rest of the app with buttons to access many of the other pages.
+<br/>
+This ability to access other sections of the app is why all prototypes contain a dropdown menu in the top left corner. So that no matter the location of the user, they always feel that they have the freedom to go anywhere else. This will ideally aide in keeping users engaged.
+<br/>
+The users current level is displayed at the top alongside their name due to its importance. Gamification of media has shown to increase engagement and so the users progress being one of the first things they see will ideally keep them focused on wanting to improve and thereby, engage more with the app.
+<br/>
+The last viewed model can be seen in the middle of the screen. This is predictive design (recognition rather than recall) that is intended to shorten the amount of actions needed for the user to get to where they want.
+<br/>
+The notification tabs on the third row are also  an example of predictive design as they have contextual buttons which are meant to make it easier for the user to act on a notification.
+<br/>
+The contact information will also be available on most pages so that the user is able to get help if they become stuck.
+<br/>
+
+
+
 Model Page<br/>
 ![LF - Model Page](https://user-images.githubusercontent.com/72602902/100546583-11158300-325a-11eb-98f0-67b7149ae6c6.png)
 ![HF - Model Page](https://user-images.githubusercontent.com/72602902/100546585-15da3700-325a-11eb-8ce2-445fff6f2897.png)
 <br/>
+The model page is meant to provide a detailed view of models and offer view of specific parts of the model for the user to view and make notes on.
+<br/>
+The library button was added to the same row as the notes button for consistency. The 'favourite' (star) could also be moved to take the place of the progress bar so that the four buttons are the same deign. The library button in the top right could also be removed for this reason.
+<br/>
+
+
 Library Page<br/>
 ![LF - Library Page](https://user-images.githubusercontent.com/72602902/100546587-17a3fa80-325a-11eb-8f47-95e8d96b4946.png)
 ![HF - Library Page](https://user-images.githubusercontent.com/72602902/100546591-1a9eeb00-325a-11eb-9a39-902d6a48beb0.png)
 ![LF - Library Page V2](https://user-images.githubusercontent.com/72602902/100546593-1d014500-325a-11eb-9a23-0e93ce98fc5e.png)
 <br/>
+The library page will hold the models that the user has viewed/downloaded. There is a search bar for ease of use. The models are arranged according to when they were last accessed and have the options of:
+download, add notes, favourites and take quiz.
+<br/>
+The 'take quiz' and 'add notes' buttons could do with a change to more discernible icons so as not to cause confusion.
+<br/>
+The second low fidelity prototype (right) can be used as a second layout that the user can choose in the settings. This layout would have a more simplistic layout and rely more on the model page to offer options on the models such as the four previously mentioned buttons on the high fidelity model.
+<br/>
+
+
 Camera Page<br/>
 ![HF - Camera Page](https://user-images.githubusercontent.com/72602902/100546634-4de17a00-325a-11eb-9e5e-f6ef6112537b.png)
 <br/>
+The camera view shows a 3D model being place in the environment using the camera. The 'lock' function will place the model down. The slider on the right will allow the user to change the size of the model. the tab at the bottom will contain the options for the page. this tab will be scrollable.
+<br/>
+
 Tutorial Page<br/>
 ![HF - Tutorial Page](https://user-images.githubusercontent.com/72602902/100546636-4fab3d80-325a-11eb-88ff-f003318d1fc0.png)
 <br/>
+The tutorial page will be shown whenever a user enters a new page for the first time and will helps users understand the app. It will see the app being greyed out and the user being guided through the pages functions by highlighted areas. 
+<br/>
+This function will be important to retaining users as frustration/confusion can cause them to leave. This users will be able to go through the tutorial at their own pace and have the option to go back to a previous part if needed.
+<br/>
+
 References<br/>
 Skeleton- <a href="https://depositphotos.com/category/professions.html">Human Skeleton bones anatomy structure of the human body isolated - 3d render - depositphotos.com</a> 
 <br/>
