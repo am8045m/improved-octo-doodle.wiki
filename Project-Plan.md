@@ -106,7 +106,7 @@ Test out app and attend to any bugs or issues
 Continued testing and working on DMP and implement the should and could have features
 
 ### Zulqarnain
-If Debugging is complete, begin adding 'should' and 'could' Have requirements
+If Debugging is complete, begin adding 'should' and 'could' have requirements
 
 # Week 8
 
