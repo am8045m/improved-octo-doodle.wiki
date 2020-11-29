@@ -20,4 +20,5 @@ Completed research into font choices and colour palettes and then created the fi
 images accessed from  
 (https://www.needpix.com/photo/1422451/skeleton-ryan-grey-3d-sculpture-isolated-white-background-human)  
 (https://www.needpix.com/photo/1760277/carburetor-engine-motor-metal-rendering-3d)  
-(https://pixabay.com/vectors/brain-3d-thought-mind-mental-3659413/)
+(https://pixabay.com/vectors/brain-3d-thought-mind-mental-3659413/)  
+(https://commons.wikimedia.org/wiki/File:Human_skull_-_anterior_view.png)
