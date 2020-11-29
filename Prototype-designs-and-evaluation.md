@@ -20,7 +20,7 @@ Model Page<br/>
 ![LF - Model Page](https://user-images.githubusercontent.com/72602902/100546583-11158300-325a-11eb-98f0-67b7149ae6c6.png)
 ![HF - Model Page](https://user-images.githubusercontent.com/72602902/100546585-15da3700-325a-11eb-8ce2-445fff6f2897.png)
 <br/>
-Libraray Page<br/>
+Library Page<br/>
 ![LF - Library Page](https://user-images.githubusercontent.com/72602902/100546587-17a3fa80-325a-11eb-8f47-95e8d96b4946.png)
 ![HF - Library Page](https://user-images.githubusercontent.com/72602902/100546591-1a9eeb00-325a-11eb-9a39-902d6a48beb0.png)
 ![LF - Library Page V2](https://user-images.githubusercontent.com/72602902/100546593-1d014500-325a-11eb-9a23-0e93ce98fc5e.png)
