@@ -34,6 +34,8 @@ Tutorial Page<br/>
 References<br/>
 Skeleton- <a href="https://depositphotos.com/category/professions.html">Human Skeleton bones anatomy structure of the human body isolated - 3d render - depositphotos.com</a> 
 <br/>
+https://depositphotos.com/319490918/stock-photo-human-skeleton-bones-anatomy-structure.html 
+<br/>
 Skull- https://www.pxfuel.com/en/free-photo-jmhdv  
 Foot- https://www.pikrepo.com/ntgtw/human-foot-skeleton 
 <br/>
