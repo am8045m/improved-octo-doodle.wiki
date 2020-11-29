@@ -61,7 +61,10 @@ Created a low fidelity prototype model of the Search page
 
 # Week 7 Skills Week
 ### Aaron
-In charge of implementing colours, fonts and other design considerations into final high-fidelity prototypes (v3)
+In charge of implementing colours, fonts and other design considerations into final high-fidelity prototypes:  
+StartPage v3  
+LibraryPage v3  
+ModelPage v3
 ### James
 Linked together the high fidelity landing, model and library pages through buttons on the Marvel prototype, Finalised logo ideas
 ### Zulqarnain
