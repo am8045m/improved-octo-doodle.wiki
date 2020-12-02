@@ -70,14 +70,16 @@ This function will be important to retaining users as frustration/confusion can 
 <br/>
 
 References<br/>
-Skeleton- <a href="https://depositphotos.com/category/professions.html">Human Skeleton bones anatomy structure of the human body isolated - 3d render - depositphotos.com</a> 
-<br/>
-https://depositphotos.com/319490918/stock-photo-human-skeleton-bones-anatomy-structure.html 
-<br/>
-Skull- https://www.pxfuel.com/en/free-photo-jmhdv  
-Foot- https://www.pikrepo.com/ntgtw/human-foot-skeleton 
-<br/>
-Arm- https://www.needpix.com/photo/1533325/upper-limb-bones-human-arm-hand-grey-background-anatomy 
+abidal, 2020. Human Skeleton Bones Anatomy Structure Of The Human Body Isolated - 3D Render. [image] Available at: <https://depositphotos.com/319490918/stock-photo-human-skeleton-bones-anatomy-structure.html> [Accessed 10 November 2020].
+<br/><br/>
+pickrepo, 2020. Blue Single Cab Pickup Truck. [image] Available at: <https://www.pikrepo.com/fsrrr/blue-single-cab-pickup-truck> [Accessed 10 November 2020].
+ <br/><br/>
+pxfuel, 2020. Skull, Human, Anatomy, Bone, Brain, Dead, Death, Fear, Forensic, Halloween. [image] Available at: <https://www.pxfuel.com/en/free-photo-jmhdv> [Accessed 10 November 2020].
+<br/><br/>
+pxfuel, 2020. Human Foot Skeleton. [image] Available at: <https://www.pikrepo.com/ntgtw/human-foot-skeleton> [Accessed 10 November 2020].
+<br/><br/>
+ Siedlecki, P., 2020. Upper Limb Bones Free Photo. [image] Available at: <https://www.needpix.com/photo/1533325/upper-limb-bones-human-arm-hand-grey-background-anatomy> [Accessed 10 November 2020].
+
 
 ## Aaron
 Completed research into font choices and colour palettes and then created the final iterations (V3) of the app UI, implementing the design considerations.  
