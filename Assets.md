@@ -4,6 +4,9 @@
 ## 3D Models
 * Maya
 
+## Visual Components
+* Photoshop
+
 ## Code
 * C#
 * Visual Studio
@@ -11,9 +14,10 @@
 ## LOGO
 * Adobe Illustrator
 
-## Sound Effects
+## Sound Effects and Audio
 * On-click sounds (royalty free)
 * Audacity
+*Fruity Loops Studio
 
 ## Colour Scheme
 * Educational theme
