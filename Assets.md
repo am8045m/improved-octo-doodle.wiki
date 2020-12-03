@@ -6,6 +6,7 @@
 
 ## Visual Components
 * Photoshop
+* Procreate
 
 ## Code
 * C#
