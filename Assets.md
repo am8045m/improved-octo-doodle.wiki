@@ -17,7 +17,7 @@
 ## Sound Effects and Audio
 * On-click sounds (royalty free)
 * Audacity
-*Fruity Loops Studio
+* Fruity Loops Studio
 
 ## Colour Scheme
 * Educational theme
