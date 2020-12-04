@@ -9,7 +9,10 @@ which was good but...
 
 ## Jordan
 Log in Page<br/>
-The login page will be the first page the user is greeted with upon initial start-up of the app. It will prompt the user to use their login and password from the Greenwich University portal. Upon successful entry, it will redirect them to the landing page.<br/>
+The login page will be the first page the user is greeted with upon initial start-up of the app. It will prompt the user to use their login and password to their account.  If they do not have one, they can sign up through pressing the sign up button wich will redirect the user to the sign up page. Upon successful entry, it will redirect them to the landing page.<br/>
+
+Sign up page <br/>
+This is where the user can create a profile for the application.  It will require a university email, username and password.  Upon signing up, the user will then be redirected to the landing page. <br/>
 
 History page<br/>
 The history page allows users to see all scans recorded on their account. It will display the name of the scan as well as the date.  Users can click on the scan name to pull up the scan from the library.  The page shows the 7 most recent scans by default. They can go back to the landing page through clicking the 3 lines or search for a specific scan name by using the search function.  This function allows users to bring up past scans as well as test results as a means to repeat for revision purposes.<br/>
