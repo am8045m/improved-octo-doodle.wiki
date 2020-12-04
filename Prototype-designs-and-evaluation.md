@@ -8,8 +8,8 @@ I did this etc
 which was good but...
 
 ## Jordan
-I did this etc
-which was good but...
+Log in Page<br/>
+The login page will be the first page the user is greeted with upon initial start-up of the app
 
 ## Zulqarnain
 Landing Page<br/>
