@@ -9,11 +9,11 @@ which was good but...
 
 ## Jordan
 Log in Page<br/>
-The login page will be the first page the user is greeted with upon initial start-up of the app. It will prompt the user to use their login and password from the Greenwich University portal. Upon successful entry, it will redirect them to the landing page.
-<br/>
+The login page will be the first page the user is greeted with upon initial start-up of the app. It will prompt the user to use their login and password from the Greenwich University portal. Upon successful entry, it will redirect them to the landing page.<br/>
+
 History page<br/>
-The history page allows users to see all scans recorded on their account. It will display the name of the scan as well as the date.  Users can click on the scan name to pull up the scan from the library.  The page shows the 7 most recent scans by default. They can go back to the landing page through clicking the 3 lines or search for a specific scan name by using the search function.  This function allows users to bring up past scans as well as test results as a means to repeat for revision purposes.
-<br/>
+The history page allows users to see all scans recorded on their account. It will display the name of the scan as well as the date.  Users can click on the scan name to pull up the scan from the library.  The page shows the 7 most recent scans by default. They can go back to the landing page through clicking the 3 lines or search for a specific scan name by using the search function.  This function allows users to bring up past scans as well as test results as a means to repeat for revision purposes.<br/>
+
 Search page<br/>
 The search function allows the user to search for specific scans recorded over the duration of their usage with the app.  A keyboard comes out limiting the user to seeing 4 searches To exit this feature entirely, users can click the back arrow and it returns them to the history page. Having this function helps the user experience as they can streamline the process down to find specific scans that they are trying to view.
 
