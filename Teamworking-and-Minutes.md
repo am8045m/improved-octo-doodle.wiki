@@ -57,6 +57,7 @@ Library Page. V2
 Created a Marvel project for producing a prototype of the app <br/>
 Created a low fidelity prototype model of the history page <br/>
 Created a low fidelity prototype model of the login screen <br/>
+Created a low fidelity prototype model of the sign up screen <br/>
 Created a low fidelity prototype model of the Search page
 
 # Week 7 Skills Week
@@ -75,6 +76,7 @@ Library Page.V1
 ### Jordan
 Created a high fidelity prototype model of the history page <br/>
 Created a high fidelity prototype model of the login page <br/>
+Created a high fidelity prototype model of the sign up page <br/>
 Created a high fidelity prototype model of the Search page 
 
 # Week 8 Evaluation
