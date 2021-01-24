@@ -93,6 +93,9 @@ pxfuel, 2020. Human Foot Skeleton. [image] Available at: <https://www.pikrepo.co
 ## Aaron
 Completed research into font choices and colour palettes and then created the final iterations (V3) of the app UI, implementing the design considerations.  
 
+![LibraryPage v3](https://user-images.githubusercontent.com/72602900/105618566-bd9a5e00-5de0-11eb-95b0-7e18559ec6af.jpg)
+![ModelPage v3](https://user-images.githubusercontent.com/72602900/105618567-c0954e80-5de0-11eb-8bd2-3acd3e901a94.jpg)
+![StartPage v3](https://user-images.githubusercontent.com/72602900/105618568-c25f1200-5de0-11eb-936e-be2093e7b9c8.jpg)
 
 
 images accessed from  
