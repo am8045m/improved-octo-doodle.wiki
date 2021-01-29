@@ -107,7 +107,7 @@ Worked on outstanding tasks from the wiki as well as making sure all work that I
 ## 1st Sprint (22-01 - 29/01, Sprint Leader: James)
 ### Aaron
 Created UI elements:
-![Icons](https://user-images.githubusercontent.com/72602900/106225745-af33b400-61dd-11eb-8ce4-7d358ad20d67.jpg)  
+![Icons](https://user-images.githubusercontent.com/72602900/106270940-a3201480-6226-11eb-969c-94251a479821.jpg)    
 Applied color and icons to replace the placeholder buttons on the base Unity project (functional butttons):  
 ![Screenshot 2021-01-28 180207](https://user-images.githubusercontent.com/72602900/106225649-827f9c80-61dd-11eb-8490-d22c7ff2e44b.png)  
 Created a card to be scanned within Vuforia for the 3D globe model:
