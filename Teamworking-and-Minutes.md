@@ -109,7 +109,7 @@ Worked on outstanding tasks from the wiki as well as making sure all work that I
 Created UI elements:
 
 Applied theme to Unity project Homepage:
-
+![Screenshot 2021-01-28 180207](https://user-images.githubusercontent.com/72602900/106225649-827f9c80-61dd-11eb-8490-d22c7ff2e44b.png)
 Created a card for the 3D globe model:
 ![GlobeCard](https://user-images.githubusercontent.com/72602900/106225257-b0181600-61dc-11eb-9f95-a8f335f5a51e.jpg)
 
