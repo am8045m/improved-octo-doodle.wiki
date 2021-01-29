@@ -15,7 +15,7 @@ Began brainstorming and forming ideas for features used in the app (AR, VR)
 
 ***
 
-## Week 3 - Project management **** (Gantt Chart)
+## Week 3 - Project management (Gantt Chart)
 ### Aaron
 Set up Trello for assigning team tasks as well as a timeline for design work
 ### Zulqarnain
