@@ -117,7 +117,8 @@ Created a card to be scanned within Vuforia for the 3D globe model:
 Work
 
 ### James
-Work
+Created prototype 3D model of the Earth:
+
 
 ### Jordan
 Work
