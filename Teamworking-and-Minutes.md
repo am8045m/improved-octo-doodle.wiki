@@ -79,11 +79,22 @@ Created a high fidelity prototype model of the login page <br/>
 Created a high fidelity prototype model of the sign up page <br/>
 Created a high fidelity prototype model of the Search page 
 
-# Week 8 Evaluation
+## Week 8 Evaluation
 ### Aaron
 Setting up group meetings to catch up with any outstanding work as well as finalising team Wiki page and Gantt Chart timeline 
 ### James
 Began reviewing content from the wiki to analyse what still needed doing, Worked with teammates to allocate credit to each member for different completed components
 ### Jordan
 Worked on outstanding tasks from the wiki as well as making sure all work that I did was credited.
-# Week 9 (Secure Designs)
+
+# TERM 2
+## 1st Sprint
+
+### Aaron
+Created UI elements:
+
+Applied theme to Unity project Homepage:
+
+Created a card for the 3D globe model:
+![GlobeCard](https://user-images.githubusercontent.com/72602900/106225257-b0181600-61dc-11eb-9f95-a8f335f5a51e.jpg)
+
