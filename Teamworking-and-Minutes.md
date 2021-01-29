@@ -5,7 +5,7 @@ of contribution (adding content, editing, etc.)
 
 ## Week 2 - Brainstorming and Technique Ideas
 ### Aaron
-Suggesting and assessing ideas for the ideas, Aiding in the brainstorming process (AR, VR, MR)
+Suggesting and assessing ideas, aiding in the brainstorming process (AR, VR, MR)
 ### Zulqarnain
 Brainstorming Ideas using SCAMPER, Bootlegging and Lateral thinking techniques
 ### James
