@@ -118,7 +118,7 @@ Work
 
 ### James
 Created prototype 3D model of the Earth:
-
+![Capture](https://user-images.githubusercontent.com/72603436/106264938-3e60bc00-621e-11eb-8e95-7d8da004993f.PNG)
 
 ### Jordan
 Work
