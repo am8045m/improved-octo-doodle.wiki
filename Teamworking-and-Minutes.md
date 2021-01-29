@@ -1,7 +1,9 @@
 This will involve the detailed minutes of team meetings with own choice of format and content, and equality
 of contribution (adding content, editing, etc.)
 
-# Week 2 - Brainstorming and Technique Ideas
+# TERM 1
+
+## Week 2 - Brainstorming and Technique Ideas
 ### Aaron
 Suggesting and assessing ideas for the ideas, Aiding in the brainstorming process (AR, VR, MR)
 ### Zulqarnain
@@ -11,14 +13,18 @@ Began the brainstorming process and formed ideas about educational and AR/VR app
 ### Jordan
 Began brainstorming and forming ideas for features used in the app (AR, VR)
 
-# Week 3 - Project management **** (Gantt Chart)
+***
+
+## Week 3 - Project management **** (Gantt Chart)
 ### Aaron
 Set up Trello for assigning team tasks as well as a timeline for design work
 ### Zulqarnain
 Set Up team on Trello and GitHub <br/>
 Added tasks to Trello and GitHub Wiki 
 
-# Week 4 - Conceptual Modelling
+***
+
+## Week 4 - Conceptual Modelling
 ### Aaron
 Research into mobile application development and implementation of VR
 ### James
@@ -30,7 +36,9 @@ Researched VR/AR apps
 Researched designing an Android app in Unity <br/>
 Researched implementing AR/VR in unity projects (AR Core, etc.) <br/>
 
-# Week 5 - Requirements Specification (Defining team member roles)
+***
+
+## Week 5 - Requirements Specification (Defining team member roles)
 ### Aaron
 Conducting research on the roles and responsibilities of the designer with considerations of UI and mobile applications
 ### James
@@ -43,7 +51,9 @@ Conducted research into my role of developer
 Created a Trello to manage project role delegation
 Assigned tasks relevant to my role under my name
 
-# Week 6 Prototype Design
+***
+
+## Week 6 Prototype Design
 ### James
 Began coming up with and refining logo ideas,
 Began creating low fidelity prototype designs
@@ -60,7 +70,9 @@ Created a low fidelity prototype model of the login screen <br/>
 Created a low fidelity prototype model of the sign up screen <br/>
 Created a low fidelity prototype model of the Search page
 
-# Week 7 Skills Week
+***
+
+## Week 7 Skills Week
 ### Aaron
 In charge of implementing colours, fonts and other design considerations into final high-fidelity prototypes:  
 StartPage v3  
@@ -79,6 +91,8 @@ Created a high fidelity prototype model of the login page <br/>
 Created a high fidelity prototype model of the sign up page <br/>
 Created a high fidelity prototype model of the Search page 
 
+***
+
 ## Week 8 Evaluation
 ### Aaron
 Setting up group meetings to catch up with any outstanding work as well as finalising team Wiki page and Gantt Chart timeline 
@@ -87,9 +101,10 @@ Began reviewing content from the wiki to analyse what still needed doing, Worked
 ### Jordan
 Worked on outstanding tasks from the wiki as well as making sure all work that I did was credited.
 
+***
+
 # TERM 2
 ## 1st Sprint
-
 ### Aaron
 Created UI elements:
 
@@ -98,3 +113,5 @@ Applied theme to Unity project Homepage:
 Created a card for the 3D globe model:
 ![GlobeCard](https://user-images.githubusercontent.com/72602900/106225257-b0181600-61dc-11eb-9f95-a8f335f5a51e.jpg)
 
+
+***
