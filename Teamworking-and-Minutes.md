@@ -134,8 +134,9 @@ Work
 Work
 
 ### James
-Continued creating models
+Continued creating models:
 ![Capture1](https://user-images.githubusercontent.com/72603436/107022107-e46f7180-679c-11eb-8878-1400b2e7268a.PNG)
+![Capture](https://user-images.githubusercontent.com/72603436/107022282-154fa680-679d-11eb-98aa-c03f3bdf188a.PNG)
 
 
 ### Jordan
