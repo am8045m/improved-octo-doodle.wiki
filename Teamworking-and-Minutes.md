@@ -76,8 +76,12 @@ Created a low fidelity prototype model of the Search page
 ### Aaron
 In charge of implementing colours, fonts and other design considerations into final high-fidelity prototypes:  
 StartPage v3  
+
 LibraryPage v3  
+
 ModelPage v3
+
+
 ### James
 Linked together the high fidelity landing, model and library pages through buttons on the Marvel prototype, Finalised logo ideas
 ### Zulqarnain
@@ -104,7 +108,10 @@ Worked on outstanding tasks from the wiki as well as making sure all work that I
 ***
 
 # TERM 2
-## 1st Sprint (22-01 - 29/01, Sprint Leader: James)
+
+***
+
+# 1st Sprint, Sprint Leader: James  (22/01 - 29/01
 ### Aaron
 Created UI elements:
 ![Icons](https://user-images.githubusercontent.com/72602900/106270940-a3201480-6226-11eb-969c-94251a479821.jpg)    
