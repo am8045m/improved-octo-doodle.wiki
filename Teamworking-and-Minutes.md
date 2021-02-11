@@ -110,8 +110,6 @@ Created UI elements:
 ![Icons](https://user-images.githubusercontent.com/72602900/106270940-a3201480-6226-11eb-969c-94251a479821.jpg)    
 Applied color and icons to replace the placeholder buttons on the base Unity project (functional butttons):  
 ![Screenshot 2021-01-28 180207](https://user-images.githubusercontent.com/72602900/106225649-827f9c80-61dd-11eb-8490-d22c7ff2e44b.png)  
-Created a card to be scanned within Vuforia for the 3D globe model:
-![GlobeCard](https://user-images.githubusercontent.com/72602900/106225257-b0181600-61dc-11eb-9f95-a8f335f5a51e.jpg)
 
 ### Zulqarnain
 Work
@@ -124,11 +122,13 @@ Created prototype 3D model of the Earth:
 Work
 
 ***
+# 2nd Sprint, Sprint Leader: Jordan
+## (29/01 - 05/02)
 
-## 2nd Sprint (29-01 - 05/02, Sprint Leader: )
+### Aaron
+Created a card to be scanned within Vuforia for the 3D globe model:
+![GlobeCard](https://user-images.githubusercontent.com/72602900/106225257-b0181600-61dc-11eb-9f95-a8f335f5a51e.jpg)
 
-## Aaron
-Work
 
 ### Zulqarnain
 Work
@@ -138,6 +138,24 @@ Continued creating models:
 ![Capture1](https://user-images.githubusercontent.com/72603436/107022107-e46f7180-679c-11eb-8878-1400b2e7268a.PNG)
 ![Capture](https://user-images.githubusercontent.com/72603436/107022282-154fa680-679d-11eb-98aa-c03f3bdf188a.PNG)
 
+
+### Jordan
+Work
+
+***
+
+## (05/02 - 12/02)
+
+## Aaron
+Continued creating card elements to accompany 3D models
+![SaturnCard](https://user-images.githubusercontent.com/72602900/107712733-d7351400-6cc1-11eb-98e6-5bb76bb8b1aa.jpg)
+
+
+### Zulqarnain
+Work
+
+### James
+Work
 
 ### Jordan
 Work
