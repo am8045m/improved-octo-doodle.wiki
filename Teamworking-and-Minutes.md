@@ -129,6 +129,7 @@ Created prototype 3D model of the Earth:
 Work
 
 ***
+
 # 2nd Sprint, Sprint Leader: Jordan
 ## (29/01 - 05/02)
 
@@ -157,6 +158,41 @@ Work
 Continued creating card elements to accompany 3D models
 ![SaturnCard](https://user-images.githubusercontent.com/72602900/107712733-d7351400-6cc1-11eb-98e6-5bb76bb8b1aa.jpg)
 
+
+### Zulqarnain
+Work
+
+### James
+Work
+
+### Jordan
+Work
+
+***
+
+## (05/02 - 12/02)
+
+## Aaron
+Continued creating card elements to accompany 3D models
+![SaturnCard](https://user-images.githubusercontent.com/72602900/107712733-d7351400-6cc1-11eb-98e6-5bb76bb8b1aa.jpg)
+
+
+### Zulqarnain
+Work
+
+### James
+Work
+
+### Jordan
+Work
+
+***
+
+# 3rd Sprint, Sprint Leader: 
+## (12/02 - 19/02)
+
+## Aaron
+Work
 
 ### Zulqarnain
 Work
