@@ -181,7 +181,7 @@ Continued creating card elements to accompany 3D models
 Work
 
 ### James
-Work
+Worked with designer to make sure all assets were in place for the Beta version of the app. Included importing models and reviewing buttons and icons
 
 ### Jordan
 Work
