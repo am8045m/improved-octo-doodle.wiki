@@ -192,6 +192,7 @@ Work
 
 ## Aaron
 Revised the design for the Library page, using the prototypes as a reference
+![Screenshot 2021-02-24 212310](https://user-images.githubusercontent.com/72602900/109067509-86241780-76e6-11eb-97cb-e76e2cdd32ee.png)
 
 ### Zulqarnain
 Work
