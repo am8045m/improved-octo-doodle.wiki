@@ -185,7 +185,8 @@ Worked with designer to make sure all assets were in place for the Beta version 
 
 ### Jordan
 Tested beta version,  
-Created teaser video
+Created teaser video,  
+Sprint reflection
 
 ***
 
