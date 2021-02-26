@@ -166,7 +166,7 @@ Work
 Work
 
 ### Jordan
-Atempted to fix compiling issues,  
+Helped fix compiling issues within unity,  
 Tested early version of app to check the camera functionality,  
 Sprint reflection
 
