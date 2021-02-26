@@ -167,7 +167,8 @@ Work
 
 ### Jordan
 Atempted to fix compiling issues,  
-Tested early version of app to check the camera functionality,
+Tested early version of app to check the camera functionality,  
+Sprint reflection
 
 ***
 
@@ -186,7 +187,7 @@ Worked with designer to make sure all assets were in place for the Beta version 
 ### Jordan
 Tested beta version,  
 Created teaser video,  
-Sprint reflection
+
 
 ***
 
