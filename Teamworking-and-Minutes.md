@@ -212,8 +212,8 @@ Created registration page.
 ## (19/02 - 26/02)
 
 ## Aaron
-Created the "lock" and "magnifying glass" icons
-Revised the ARAL Logo
+Created the "lock" icon
+Revised the ARAL Logo with Artist
 
 ### Zulqarnain
 Work
@@ -224,7 +224,7 @@ Work
 ### Jordan
 Work
 
-# 3rd Sprint, Sprint Leader: Aaron
+# 4th Sprint, Sprint Leader: Aaron
 ## (26/02 - 05/03)
 
 ## Aaron
