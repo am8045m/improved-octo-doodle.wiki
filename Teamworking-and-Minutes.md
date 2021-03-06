@@ -111,7 +111,9 @@ Worked on outstanding tasks from the wiki as well as making sure all work that I
 
 ***
 
-# 1st Sprint, Sprint Leader: James  (22/01 - 29/01
+# 1st Sprint, Sprint Leader: James  
+## (22/01 - 29/01)
+
 ### Aaron
 Created UI elements:
 ![Icons](https://user-images.githubusercontent.com/72602900/106270940-a3201480-6226-11eb-969c-94251a479821.jpg)    
@@ -174,7 +176,7 @@ Sprint reflection
 
 ## (05/02 - 12/02)
 
-## Aaron
+### Aaron
 Created a Lock icon for use as a UI element
 
 
@@ -191,7 +193,7 @@ Created teaser video,
 
 ***
 
-# 3rd Sprint, Sprint Leader: 
+# 3rd Sprint, Sprint Leader: Zulqarnain
 ## (12/02 - 19/02)
 
 ## Aaron
@@ -206,3 +208,33 @@ Work
 
 ### Jordan
 Created registration page.
+
+## (19/02 - 26/02)
+
+## Aaron
+Created the "lock" and "magnifying glass" icons
+Revised the ARAL Logo
+
+### Zulqarnain
+Work
+
+### James
+Work
+
+### Jordan
+Work
+
+# 3rd Sprint, Sprint Leader: Aaron
+## (26/02 - 05/03)
+
+## Aaron
+Created a Solar System model, building upon the artists previous models
+
+### Zulqarnain
+Work
+
+### James
+Website
+
+### Jordan
+Work
