@@ -239,3 +239,15 @@ Began designing the website for the app and created the prototype shown in the i
 
 ### Jordan
 Work
+
+## (05/03 - 12/03
+
+## Aaron
+
+### Zulqarnain
+
+### James
+![Capture26](https://user-images.githubusercontent.com/72603436/110841819-4b9dab80-829e-11eb-9ed2-91d5add33239.PNG)
+Created website based off of the prototype using HTML
+
+### Jordan
