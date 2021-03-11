@@ -234,7 +234,8 @@ Created a Solar System model, building upon the artists previous models
 Work
 
 ### James
-Website
+![Capture25](https://user-images.githubusercontent.com/72603436/110841430-c4e8ce80-829d-11eb-8cd3-398522a2edb5.PNG)
+Began designing the website for the app and created the prototype shown in the image
 
 ### Jordan
 Work
