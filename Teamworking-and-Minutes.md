@@ -165,7 +165,8 @@ Continued creating card elements to accompany 3D models
 Work
 
 ### James
-Work
+Further developed models to include a cut out section of the planets
+![Capture28](https://user-images.githubusercontent.com/72603436/110842673-4ee56700-829f-11eb-8edb-b210b5fa53fc.PNG)
 
 ### Jordan
 Helped fix compiling issues within unity,  
@@ -204,7 +205,8 @@ Revised the design for the Library page, using the prototypes as a reference
 Work
 
 ### James
-Work
+Continued with the cut out versions of the planet models in Maya
+![Capture29](https://user-images.githubusercontent.com/72603436/110842679-5278ee00-829f-11eb-95d0-3b70223b1f19.PNG)
 
 ### Jordan
 Created registration page.
@@ -219,7 +221,8 @@ Revised the ARAL Logo with Artist
 Work
 
 ### James
-Work
+Finalised the cut out planet models
+![Capture27](https://user-images.githubusercontent.com/72603436/110842683-54db4800-829f-11eb-9064-8a29503db1ba.PNG)
 
 ### Jordan
 Work
