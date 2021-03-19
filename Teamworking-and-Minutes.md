@@ -164,9 +164,10 @@ Continued creating card elements to accompany 3D models
 
 
 ### Zulqarnain
-Added the function to create notes and attach to a 3D mode, as well as the ability to save and delete models
+Added the function to create notes and attach to a 3D model
 Worked on adding rotational functions to the AR camera for more freedom when viewing the 3D models
-Begun fixing bugs regarding incorrect proportions for the 3D models
+Tested the touch screen controls that would replace the rotate XYZ buttons currently in place on the AR camera
+
 
 ### James
 Further developed models to include a cut-out section of the planets
@@ -186,10 +187,11 @@ Created a Lock icon for use as a UI element
 
 
 ### Zulqarnain
-Work
+Finalised implementation of touch controls to interact with the pages and also the 3D models
+Begun fixing bugs regarding incorrect proportions for the 3D models
 
 ### James
-Worked with designer to make sure all assets were in place for the Beta version of the app. Included importing models and reviewing buttons and icons
+Worked with the designer to make sure all assets were in place for the Beta version of the app. Included importing models and reviewing buttons and icons
 
 ### Jordan
 Tested beta version,  
@@ -207,7 +209,8 @@ Revised the design for the Library page, using the prototypes as a reference
 ![Screenshot 2021-02-24 212310](https://user-images.githubusercontent.com/72602900/109067509-86241780-76e6-11eb-97cb-e76e2cdd32ee.png)
 
 ### Zulqarnain
-Work
+Created the library page, adding icon placeholders for the designer to replace
+Begun testing methods of including the tutorial screen when starting up the app (active, inactive canvas)
 
 ### James
 Continued with the cut-out versions of the planet models in Maya
@@ -224,7 +227,10 @@ Created the "lock" icon
 Revised the ARAL Logo with Artist
 
 ### Zulqarnain
-Work
+Linked library page to the home page and included screenshots to act as a preview for the models
+The notes section was fixed and now allows users to view, save and delete their notes
+The tutorial section was finalised and tested.
+Pinch and swipe controls added scale and rotate function to the models, replacing all UI button controls
 
 ### James
 Finalised the cut-out planet models
@@ -241,7 +247,9 @@ Continued work on the registration page,
 Created a Solar System model, building upon the artists previous models
 
 ### Zulqarnain
-Work
+Linked primary and secondary models and the ability to switch between the two with a button press
+Created process for bug reporting which logs user comments and creates a troubleshooting card on the team's Trello
+
 
 ### James
 ![Capture25](https://user-images.githubusercontent.com/72603436/110841430-c4e8ce80-829d-11eb-8cd3-398522a2edb5.PNG)
@@ -257,7 +265,8 @@ Applied the app's theme to the new registration and login pages
 
 
 ### Zulqarnain
-Created the final versions of the Log in / sign up registration pages that link to one another
+Created the final versions of the Log in / sign up registration pages that link to one another (by combining them one scene and then activating/deactivating canvases respectively)
+Overhauled the home, library and model pages, effectively optimising switching between screens)
 
 ### James
 ![Capture26](https://user-images.githubusercontent.com/72603436/110841819-4b9dab80-829e-11eb-9ed2-91d5add33239.PNG)
