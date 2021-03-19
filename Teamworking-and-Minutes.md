@@ -245,6 +245,8 @@ Continued work on the registration page,
 
 ## Aaron
 Created a Solar System model, building upon the artists previous models
+![Screenshot 2021-03-19 214301](https://user-images.githubusercontent.com/72602900/111845185-42df5200-88fc-11eb-8845-8a93aeb1b01d.png)
+
 
 ### Zulqarnain
 Linked primary and secondary models and the ability to switch between the two with a button press
