@@ -223,7 +223,6 @@ Researched databasing in unity.
 ## (19/02 - 26/02)
 
 ## Aaron
-Created the "lock" icon
 Revised the ARAL Logo with Artist
 
 ### Zulqarnain
