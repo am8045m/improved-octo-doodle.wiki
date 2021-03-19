@@ -1,7 +1,7 @@
 ## The team’s initial artefact designs created within Marvel, team contributions and evaluation of work
 
 Prototypes can be accessed here:
-https://marvelapp.com/project/5281077 (link to marvel)
+https://marvelapp.com/prototype/6cedjic (link to marvel)
 
 ## James
 I did this etc
