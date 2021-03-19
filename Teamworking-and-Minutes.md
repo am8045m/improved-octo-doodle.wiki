@@ -259,6 +259,7 @@ Continued work on the registration page
 
 ## Aaron
 Applied the app's theme to the new registration and login pages
+![Screenshot 2021-03-19 232937](https://user-images.githubusercontent.com/72602900/111851438-0b2bd680-890b-11eb-90a4-b1df92796ae5.png)
 
 
 ### Zulqarnain
