@@ -209,7 +209,8 @@ Continued with the cut-out versions of the planet models in Maya
 ![Capture29](https://user-images.githubusercontent.com/72603436/110842679-5278ee00-829f-11eb-95d0-3b70223b1f19.PNG)
 
 ### Jordan
-Created registration page.
+Created registration page.  
+Researched databasing in unity. 
 
 ## (19/02 - 26/02)
 
@@ -225,7 +226,7 @@ Finalised the cut-out planet models
 ![Capture27](https://user-images.githubusercontent.com/72603436/110842683-54db4800-829f-11eb-9064-8a29503db1ba.PNG)
 
 ### Jordan
-Work
+Continued work on registration page
 
 # 4th Sprint, Sprint Leader: Aaron
 ## (26/02 - 05/03)
@@ -241,7 +242,7 @@ Work
 Began designing the website for the app and created the prototype shown in the image
 
 ### Jordan
-Work
+Continued work on registration page
 
 ## (05/03 - 12/03
 
