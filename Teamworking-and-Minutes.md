@@ -224,6 +224,7 @@ Researched databasing in unity.
 
 ## Aaron
 Revised the ARAL Logo with Artist
+![With bg](https://user-images.githubusercontent.com/72602900/111844916-ce0c1800-88fb-11eb-9889-f2e52482ad8f.png)
 
 ### Zulqarnain
 Linked library page to the home page and included screenshots to act as a preview for the models
