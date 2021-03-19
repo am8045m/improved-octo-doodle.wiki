@@ -205,7 +205,7 @@ Revised the design for the Library page, using the prototypes as a reference
 Work
 
 ### James
-Continued with the cut out versions of the planet models in Maya
+Continued with the cut-out versions of the planet models in Maya
 ![Capture29](https://user-images.githubusercontent.com/72603436/110842679-5278ee00-829f-11eb-95d0-3b70223b1f19.PNG)
 
 ### Jordan
@@ -221,7 +221,7 @@ Revised the ARAL Logo with Artist
 Work
 
 ### James
-Finalised the cut out planet models
+Finalised the cut-out planet models
 ![Capture27](https://user-images.githubusercontent.com/72603436/110842683-54db4800-829f-11eb-9064-8a29503db1ba.PNG)
 
 ### Jordan
@@ -246,11 +246,15 @@ Work
 ## (05/03 - 12/03
 
 ## Aaron
+Applied the app's theme to the new registration and login pages
+
 
 ### Zulqarnain
+Created the final versions of the Log in / sign up registration pages that link to one another
 
 ### James
 ![Capture26](https://user-images.githubusercontent.com/72603436/110841819-4b9dab80-829e-11eb-9ed2-91d5add33239.PNG)
-Created website based off of the prototype using HTML
+Created website based on the prototype using HTML
 
 ### Jordan
+Finalised registration page
