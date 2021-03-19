@@ -228,7 +228,7 @@ Finalised the cut-out planet models
 
 ### Jordan
 Continued work on the registration page,  
-
+![register page](https://user-images.githubusercontent.com/72603113/111766963-0d0b8080-889e-11eb-9294-02bbc25bb179.JPG)
 
 # 4th Sprint, Sprint Leader: Aaron
 ## (26/02 - 05/03)
