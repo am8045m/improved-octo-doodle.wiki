@@ -4,8 +4,6 @@ Prototypes can be accessed here:
 https://marvelapp.com/prototype/6cedjic (link to marvel)
 
 ## James
-I did this etc
-which was good but...
 
 ## Jordan
 Log in Page<br/>
