@@ -207,7 +207,7 @@ Revised the design for the Library page, using the prototypes as a reference
 
 ### Zulqarnain
 Created the library page, adding icon placeholders for the designer to replace
-Begun testing methods of including the tutorial screen when starting up the app (active, inactive canvas). Created the sign up page an dset up parameters for the input fields.
+Begun testing methods of including the tutorial screen when starting up the app (active, inactive canvas).
 
 ### James
 Continued with the cut-out versions of the planet models in Maya
@@ -225,10 +225,8 @@ Revised the ARAL Logo with Artist
 
 ### Zulqarnain
 Linked library page to the home page and included screenshots to act as a preview for the models
-The notes section was fixed and now allows users to view, save and delete their notes
 Finalised tutorial screens and tested them for bugs
-Completed code for pinch and swipe controls to allow scale and rotate controls to the models, replacing all UI button controls
-
+Tested the apk versions of the project to test for bugs and quality of UI elements.
 ### James
 Finalised the cut-out planet models
 ![Capture27](https://user-images.githubusercontent.com/72603436/110842683-54db4800-829f-11eb-9064-8a29503db1ba.PNG)
@@ -246,7 +244,7 @@ Created a Solar System model, building upon the artists previous models
 
 
 ### Zulqarnain
-Linked primary and secondary models and the ability to switch between the two with a button press
+Linked primary and secondary models and the ability to switch between the two with a button press when user is placing models into the environment
 Created process for bug reporting which logs user comments and creates a troubleshooting card on the team's Trello
 
 
