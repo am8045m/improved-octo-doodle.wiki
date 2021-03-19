@@ -121,7 +121,7 @@ Applied color and icons to replace the placeholder buttons on the base Unity pro
 ![Screenshot 2021-01-28 180207](https://user-images.githubusercontent.com/72602900/106225649-827f9c80-61dd-11eb-8490-d22c7ff2e44b.png)  
 
 ### Zulqarnain
-Applied Augmented Reality function to the unity camera scene. Used Vuforia plugin to create target image that would project 3D models.
+Applied Augmented Reality functionality to the unity camera scene. Used Vuforia plugin to create a target image that would project 3D models.
 Created the home screen button which sends the use back to the homepage
 
 ### James
@@ -142,7 +142,7 @@ Created a card to be scanned within Vuforia for the 3D globe model:
 
 
 ### Zulqarnain
-Due to problems with Vuforia, switched to AR Core and overhauled AR implementation within app
+Due to problems with Vuforia, switched to AR Core and overhauled AR implementation within the app
 Included a reticle to better aim the AR camera and target the plane
 
 ### James
@@ -164,9 +164,9 @@ Continued creating card elements to accompany 3D models
 
 
 ### Zulqarnain
-Added the function to create notes and attach to a 3D model
+Added the function to create notes and attach them to a 3D model
 Worked on adding rotational functions to the AR camera for more freedom when viewing the 3D models
-Tested the touch screen controls that would replace the rotate XYZ buttons currently in place on the AR camera
+Started coding the touch screen controls that would replace the rotate XYZ buttons currently in place on the AR camera
 
 
 ### James
