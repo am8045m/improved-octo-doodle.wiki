@@ -19,7 +19,7 @@ Began brainstorming and forming ideas for features used in the app (AR, VR)
 ### Aaron
 Set up Trello for assigning team tasks as well as a timeline for design work
 ### Zulqarnain
-Set Up team on Trello and GitHub <br/>
+Set-Up team on Trello and GitHub <br/>
 Added tasks to Trello and GitHub Wiki 
 
 ***
@@ -28,7 +28,7 @@ Added tasks to Trello and GitHub Wiki
 ### Aaron
 Research into mobile application development and implementation of VR
 ### James
-Researched similar mobile apps in the AR/VR educational genre, found an article related to topic; https://librarysearch.gre.ac.uk/client/en_GB/gre/search/detailnonmodal/eds:$002f$002f-1412568528$002f0$002fedseee$007c$007cedseee.9090550/ada
+Researched similar mobile apps in the AR/VR educational genre, found an article related to the topic; https://librarysearch.gre.ac.uk/client/en_GB/gre/search/detailnonmodal/eds:$002f$002f-1412568528$002f0$002fedseee$007c$007cedseee.9090550/ada
 ### Zulqarnain
 Researched designing an Android app on Unity engine <br/>
 Researched VR/AR apps
@@ -40,14 +40,14 @@ Researched implementing AR/VR in unity projects (AR Core, etc.) <br/>
 
 ## Week 5 - Requirements Specification (Defining team member roles)
 ### Aaron
-Conducting research on the roles and responsibilities of the designer with considerations of UI and mobile applications
+Conducted research on the roles and responsibilities of the designer with considerations of UI and mobile applications
 ### James
 Looked into the roles and responsibilities of the artist in the context of mobile applications
 ### Zulqarnain
 Added to the requirements lists <br/>
 Added tasks related to my role on Trello and assigned them under my name
 ### Jordan
-Conducted research into my role of developer
+Conducted research into my role of a developer
 Created a Trello to manage project role delegation
 Assigned tasks relevant to my role under my name
 
@@ -58,7 +58,7 @@ Assigned tasks relevant to my role under my name
 Began coming up with and refining logo ideas,
 Began creating low fidelity prototype designs
 ### Zulqarnain
-Joined team on Marvel and started creating Low fidelity prototypes for: <br/>
+Joined the team on Marvel and started creating Low fidelity prototypes for: <br/>
 Landing Page.V1 <br/>
 Model Page.V1 <br/>
 Library Page.V1 <br/>
@@ -67,7 +67,7 @@ Library Page. V2
 Created a Marvel project for producing a prototype of the app <br/>
 Created a low fidelity prototype model of the history page <br/>
 Created a low fidelity prototype model of the login screen <br/>
-Created a low fidelity prototype model of the sign up screen <br/>
+Created a low fidelity prototype model of the sign-up screen <br/>
 Created a low fidelity prototype model of the Search page
 
 ***
@@ -83,7 +83,7 @@ ModelPage v3
 
 
 ### James
-Linked together the high fidelity landing, model and library pages through buttons on the Marvel prototype, Finalised logo ideas
+Linked together with the high fidelity landing, model and library pages through buttons on the Marvel prototype, Finalised logo ideas
 ### Zulqarnain
 Started creating High fidelity prototypes for: <br/>
 Landing Page.V1 <br/>
@@ -92,7 +92,7 @@ Library Page.V1
 ### Jordan
 Created a high fidelity prototype model of the history page <br/>
 Created a high fidelity prototype model of the login page <br/>
-Created a high fidelity prototype model of the sign up page <br/>
+Created a high fidelity prototype model of the sign-up page <br/>
 Created a high fidelity prototype model of the Search page 
 
 ***
@@ -117,7 +117,7 @@ Worked on outstanding tasks from the wiki as well as making sure all work that I
 ### Aaron
 Created UI elements:
 ![Icons](https://user-images.githubusercontent.com/72602900/106270940-a3201480-6226-11eb-969c-94251a479821.jpg)    
-Applied color and icons to replace the placeholder buttons on the base Unity project (functional butttons):  
+Applied colour and icons to replace the placeholder buttons on the base Unity project (functional buttons):  
 ![Screenshot 2021-01-28 180207](https://user-images.githubusercontent.com/72602900/106225649-827f9c80-61dd-11eb-8490-d22c7ff2e44b.png)  
 
 ### Zulqarnain
@@ -175,7 +175,7 @@ Further developed models to include a cut-out section of the planets
 
 ### Jordan
 Helped fix compiling issues within unity,  
-Tested early version of app to check the camera functionality,  
+Tested early version of the app to check the camera functionality,  
 Sprint reflection
 
 ***
@@ -229,8 +229,8 @@ Revised the ARAL Logo with Artist
 ### Zulqarnain
 Linked library page to the home page and included screenshots to act as a preview for the models
 The notes section was fixed and now allows users to view, save and delete their notes
-The tutorial section was finalised and tested.
-Pinch and swipe controls added scale and rotate function to the models, replacing all UI button controls
+Finalised tutorial screens and tested them for bugs
+Coded pinch and swipe controls to allow scale and rotate controls to the models, replacing all UI button controls
 
 ### James
 Finalised the cut-out planet models
@@ -258,7 +258,7 @@ Created process for bug reporting which logs user comments and creates a trouble
 Began designing the website for the app and created the prototype shown in the image
 
 ### Jordan
-Continued work on registration page
+Continued work on the registration page
 
 ## (05/03 - 12/03
 
