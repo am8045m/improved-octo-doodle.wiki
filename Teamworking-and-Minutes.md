@@ -122,7 +122,7 @@ Applied colour and icons to replace the placeholder buttons on the base Unity pr
 
 ### Zulqarnain
 Applied Augmented Reality functionality to the unity camera scene. Used Vuforia plugin to create a target image that would project 3D models.
-Created the home screen button which sends the use back to the homepage
+Created the home screen button which sends the use back to the homepage Tested the systems ability to recognise trigger images that are a part of an AR reference library.
 
 ### James
 Created prototype 3D model of the Earth:
@@ -142,8 +142,7 @@ Created a card to be scanned within Vuforia for the 3D globe model:
 
 
 ### Zulqarnain
-Due to problems with Vuforia, switched to AR Core and overhauled AR implementation within the app
-Included a reticle to better aim the AR camera and target the plane
+Began work on touch control (rotation, scale, placement) but this was not completed. Due to problems with Vuforia, switched to AR Core and overhauled AR implementation within the app. Included a reticule to visualize the aim the AR camera and target the plane.
 
 ### James
 Continued creating models:
@@ -164,9 +163,7 @@ Continued creating card elements to accompany 3D models
 
 
 ### Zulqarnain
-Added the function to create notes and attach them to a 3D model
-Worked on adding rotational functions to the AR camera for more freedom when viewing the 3D models
-Started coding the touch screen controls that would replace the rotate XYZ buttons currently in place on the AR camera
+Further worked on adding rotational functions to the AR camera for more freedom when viewing the 3D models. Added the notes function to the model page with save and discard buttons to more control.Started coding the touch screen controls that would replace the rotate XYZ buttons currently in place on the AR camera. The packages (ARCore, XRMangement, ARSbsystems) in the project had collisions due to incompatible versions. This required research to find the compatible versions for unity. A backup project was created to test the compatability of said packages so as not to hinder the main file. 
 
 
 ### James
@@ -210,7 +207,7 @@ Revised the design for the Library page, using the prototypes as a reference
 
 ### Zulqarnain
 Created the library page, adding icon placeholders for the designer to replace
-Begun testing methods of including the tutorial screen when starting up the app (active, inactive canvas)
+Begun testing methods of including the tutorial screen when starting up the app (active, inactive canvas). Created the sign up page an dset up parameters for the input fields.
 
 ### James
 Continued with the cut-out versions of the planet models in Maya
@@ -230,7 +227,7 @@ Revised the ARAL Logo with Artist
 Linked library page to the home page and included screenshots to act as a preview for the models
 The notes section was fixed and now allows users to view, save and delete their notes
 Finalised tutorial screens and tested them for bugs
-Coded pinch and swipe controls to allow scale and rotate controls to the models, replacing all UI button controls
+Completed code for pinch and swipe controls to allow scale and rotate controls to the models, replacing all UI button controls
 
 ### James
 Finalised the cut-out planet models
